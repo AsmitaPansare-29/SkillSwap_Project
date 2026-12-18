@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login — SkillSwap</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <a class="brand" href="index.html">🔄 SkillSwap</a>
+      <div class="nav-links"><a href="register.html">Create account</a></div>
+    </div>
+  </nav>
+
+  <div class="auth-wrapper">
+    <div class="card auth-card">
+      <h1>Welcome back</h1>
+      <p class="sub">Log in to find your next learning partner.</p>
+
+      <form id="login-form">
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input class="form-control" type="email" id="email" required placeholder="you@example.com">
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input class="form-control" type="password" id="password" required placeholder="••••••••">
+        </div>
+        <div id="form-error" class="form-error" style="display:none;"></div>
+        <button class="btn btn-primary btn-block" type="submit" id="submit-btn">Log In</button>
+      </form>
+
+      <p class="auth-switch">Don't have an account? <a href="register.html">Sign up</a></p>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

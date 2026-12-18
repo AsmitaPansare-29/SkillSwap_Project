@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard — SkillSwap</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar" id="navbar"></nav>
+
+  <div class="container">
+    <div class="page-header">
+      <h1 id="greeting">Welcome back</h1>
+      <p class="text-muted">Here's what's happening with your learning journey.</p>
+    </div>
+
+    <div class="grid grid-4 mb-24" id="stat-cards">
+      <div class="stat-card"><div class="stat-value" id="stat-teach">–</div><div class="stat-label">Skills I Teach</div></div>
+      <div class="stat-card"><div class="stat-value" id="stat-learn">–</div><div class="stat-label">Skills I Want</div></div>
+      <div class="stat-card"><div class="stat-value" id="stat-connections">–</div><div class="stat-label">Active Connections</div></div>
+      <div class="stat-card"><div class="stat-value" id="stat-sessions">–</div><div class="stat-label">Upcoming Sessions</div></div>
+    </div>
+
+    <div class="grid grid-2">
+      <div class="card">
+        <div class="flex-between mb-16">
+          <h2 class="card-title" style="margin:0;">Recommended Matches</h2>
+          <a href="find-partners.html" class="text-sm">See all →</a>
+        </div>
+        <div id="matches-list"><div class="spinner"></div></div>
+      </div>
+
+      <div class="card">
+        <div class="flex-between mb-16">
+          <h2 class="card-title" style="margin:0;">Pending Requests</h2>
+          <a href="requests.html" class="text-sm">See all →</a>
+        </div>
+        <div id="requests-list"><div class="spinner"></div></div>
+      </div>
+    </div>
+
+    <div class="grid grid-2 mt-16 mb-24">
+      <div class="card">
+        <h2 class="card-title">My Skills</h2>
+        <p class="text-muted text-sm mb-8">I teach</p>
+        <div class="chip-list mb-16" id="teach-chips"></div>
+        <p class="text-muted text-sm mb-8">I want to learn</p>
+        <div class="chip-list" id="learn-chips"></div>
+        <a href="profile.html" class="btn btn-secondary btn-sm mt-16">Manage skills</a>
+      </div>
+
+      <div class="card">
+        <h2 class="card-title">Upcoming Sessions</h2>
+        <div id="sessions-list"><div class="spinner"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

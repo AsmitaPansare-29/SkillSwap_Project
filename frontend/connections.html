@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Connections — SkillSwap</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar" id="navbar"></nav>
+
+  <div class="container">
+    <div class="page-header">
+      <h1>My Learning Partners</h1>
+      <p class="text-muted">People you're actively exchanging skills with.</p>
+    </div>
+    <div id="connections-container"><div class="spinner"></div></div>
+  </div>
+
+  <!-- Schedule session modal -->
+  <div class="modal-backdrop" id="schedule-modal" style="display:none;">
+    <div class="modal-box">
+      <h3>Schedule a Session</h3>
+      <form id="schedule-form">
+        <input type="hidden" id="schedule-connection-id">
+        <div class="form-group">
+          <label>Date</label>
+          <input class="form-control" type="date" id="schedule-date" required>
+        </div>
+        <div class="form-group">
+          <label>Time</label>
+          <input class="form-control" type="time" id="schedule-time" required>
+        </div>
+        <div class="form-group">
+          <label>Notes (optional)</label>
+          <textarea class="form-control" id="schedule-notes"></textarea>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-outline" onclick="closeScheduleModal()">Cancel</button>
+          <button type="submit" class="btn btn-primary">Schedule</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Report User Modal -->
+<div class="modal-backdrop" id="report-modal" style="display:none;">
+  <div class="modal-box">
+    <h3>Report User</h3>
+    <form id="report-form">
+      <input type="hidden" id="reported-user-id">
+
+      <div class="form-group">
+        <label>Reason</label>
+        <select class="form-control" id="report-reason" required>
+          <option value="">Select a reason</option>
+          <option value="Inappropriate behaviour">Inappropriate behaviour</option>
+          <option value="Harassment">Harassment</option>
+          <option value="Fake profile">Fake profile</option>
+          <option value="Spam">Spam</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Additional Details (optional)</label>
+        <textarea class="form-control" id="report-details"></textarea>
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn btn-outline" onclick="closeReportModal()">Cancel</button>
+        <button type="submit" class="btn btn-danger">Submit Report</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/connections.js"></script>
+</body>
+</html>

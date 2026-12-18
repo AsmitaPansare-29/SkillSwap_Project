@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard — SkillSwap</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar" id="navbar"></nav>
+
+  <div class="container">
+    <div class="page-header">
+      <h1>Admin Dashboard</h1>
+      <p class="text-muted">Platform overview, users, and reported content.</p>
+    </div>
+
+    <div class="grid grid-4 mb-24" id="stats-cards">
+      <div class="spinner"></div>
+    </div>
+
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="users" onclick="switchAdminTab('users')">Users</button>
+      <button class="tab-btn" data-tab="reports" onclick="switchAdminTab('reports')">Reports</button>
+    </div>
+
+    <div id="admin-container"><div class="spinner"></div></div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

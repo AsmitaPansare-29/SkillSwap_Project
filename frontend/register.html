@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign Up — SkillSwap</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <a class="brand" href="index.html">🔄 SkillSwap</a>
+      <div class="nav-links"><a href="login.html">Log in</a></div>
+    </div>
+  </nav>
+
+  <div class="auth-wrapper">
+    <div class="card auth-card">
+      <h1>Create your account</h1>
+      <p class="sub">Join SkillSwap and start exchanging skills with peers.</p>
+
+      <form id="register-form">
+        <div class="form-group">
+          <label for="name">Full name</label>
+          <input class="form-control" type="text" id="name" required placeholder="Jane Doe">
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input class="form-control" type="email" id="email" required placeholder="you@example.com">
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input class="form-control" type="password" id="password" required placeholder="At least 6 characters">
+          <div class="form-hint">Must include at least one letter and one number.</div>
+        </div>
+        <div id="form-error" class="form-error" style="display:none;"></div>
+        <button class="btn btn-primary btn-block" type="submit" id="submit-btn">Create Account</button>
+      </form>
+
+      <p class="auth-switch">Already have an account? <a href="login.html">Log in</a></p>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

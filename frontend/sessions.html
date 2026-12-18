@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sessions — SkillSwap</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar" id="navbar"></nav>
+
+  <div class="container">
+    <div class="page-header">
+      <h1>Learning Sessions</h1>
+      <p class="text-muted">Track and manage your learning sessions with your learning partners.</p>
+    </div>
+    <div id="sessions-container"><div class="spinner"></div></div>
+  </div>
+
+  <!-- Rating modal -->
+  <div class="modal-backdrop" id="rating-modal" style="display:none;">
+    <div class="modal-box">
+      <h3>Rate this session</h3>
+      <p>How was your learning session?</p>
+      <form id="rating-form">
+        <input type="hidden" id="rating-session-id">
+        <div class="form-group">
+          <label>Stars</label>
+          <select class="form-control" id="rating-stars">
+            <option value="5">★★★★★ Excellent</option>
+            <option value="4">★★★★☆ Good</option>
+            <option value="3">★★★☆☆ Okay</option>
+            <option value="2">★★☆☆☆ Below expectations</option>
+            <option value="1">★☆☆☆☆ Poor</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Review (optional)</label>
+          <textarea class="form-control" id="rating-review" placeholder="What went well?"></textarea>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-outline" onclick="closeRatingModal()">Skip</button>
+          <button type="submit" class="btn btn-primary">Submit Rating</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/sessions.js"></script>
+</body>
+</html>
